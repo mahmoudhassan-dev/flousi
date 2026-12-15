@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "فلوسي",
+  "short_name": "فلوسي",
+  "description": "دخل ومصروف: سجل الفلوس اللي داخلة واللي بتصرفها، وشوف فاضل معاك كام.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#fdfcfb",
+  "theme_color": "#fdfcfb",
+  "categories": ["finance", "productivity"],
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
